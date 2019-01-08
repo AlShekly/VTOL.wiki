@@ -1,0 +1,4 @@
+Welcome to the VTOL wiki!
+
+
+i'm trying to make a vertical takeoff and landing unmanned radio controlled vehicle that have the aerodynamic advantages of a flying wing and the practicality and accuracy of an multi-rotor.
