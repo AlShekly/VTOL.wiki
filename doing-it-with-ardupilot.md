@@ -1,3 +1,8 @@
-since i'm not using a [Closed hardware](http://ardupilot.org/plane/docs/common-autopilots.html#closed-hardware) for autopilot a have to install the [autopilot firmware](http://firmware.ardupilot.org/) on the bored and i used [clean-flight](https://chrome.google.com/webstore/detail/cleanflight-configurator/enacoimjcgeinfnnnpajinjgmkahmfgb?hl=en) configuration to do it since its can communicate with the FC by default and capital of flashing firmware on it.
+### why am i doing this?
+
+### what am using to do this?
+
+### how dd i do it?
+since i'm not using a [Closed hardware](http://ardupilot.org/plane/docs/common-autopilots.html#closed-hardware) for autopilot a have to install the [autopilot firmware](http://firmware.ardupilot.org/) on the bored and i used [clean-flight](https://chrome.google.com/webstore/detail/cleanflight-configurator/enacoimjcgeinfnnnpajinjgmkahmfgb?hl=en) configuration to do it since its can communicate with the FC by default and capable of flashing firmware on it.
 
 after i have ardupilot installed i configure the VTOL tail-sitter 
