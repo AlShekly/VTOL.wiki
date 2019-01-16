@@ -9,3 +9,5 @@ firstly i read and calculate the pitch roll and yaw axes on the arduino and then
 ther code for arduino is [ArduinoFC_v1](https://github.com/YihiaShakly/VTOL/tree/master/ArduinoFC_v1)
 and then for the processing program i read the serial port and ignore all “null”s with "try and catch" and then display the values on a aircraft 3d model 
 and the code is [processingFC_v1](https://github.com/YihiaShakly/VTOL/tree/master/processingFC_v1) 
+>
+![](https://github.com/YihiaShakly/VTOL/blob/master/WhatsApp%20Image%202019-01-16%20at%2010.57.30%20AM.jpeg?raw=true)
