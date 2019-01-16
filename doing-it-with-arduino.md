@@ -6,6 +6,6 @@ MPU 6050,
 2.4GH DSMX receiver
 ### how dd i do it?
 firstly i read and calculate the pitch roll and yaw axes on the arduino and then just send it through the serial port so i can display it on the computer
-ther code for arduino is ArduinoFC_v1 
+ther code for arduino is [ArduinoFC_v1](https://github.com/YihiaShakly/VTOL/tree/master/ArduinoFC_v1)
 and then for the processing program i read the serial port and ignore all “null”s with "try and catch" and then display the values on a aircraft 3d model 
-and the code is processingFC_v1 
+and the code is [processingFC_v1](https://github.com/YihiaShakly/VTOL/tree/master/processingFC_v1) 
