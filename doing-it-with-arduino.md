@@ -11,3 +11,4 @@ and then for the processing program i read the serial port and ignore all “nul
 and the code is [processingFC_v1](https://github.com/YihiaShakly/VTOL/tree/master/processingFC_v1) 
 >
 ![](https://github.com/YihiaShakly/VTOL/blob/master/WhatsApp%20Image%202019-01-16%20at%2010.57.30%20AM.jpeg?raw=true)
+![](https://github.com/YihiaShakly/VTOL/blob/master/WhatsApp%20Video%202019-01-16%20at%205.54.57%20PM.gif?raw=true)
