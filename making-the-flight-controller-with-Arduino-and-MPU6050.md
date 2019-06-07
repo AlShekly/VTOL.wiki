@@ -1,5 +1,5 @@
 ### why am I doing this?
-I want to create my own custom flight controller/ configurator
+I want to create my own custom flight controller/ configurator for the aircraft so I can develop a better knowledge of the software and writing my own code gave me more capabilities and customization potion.
 ### what am I using to do this?
 Arduino nano, 
 MPU 6050,
