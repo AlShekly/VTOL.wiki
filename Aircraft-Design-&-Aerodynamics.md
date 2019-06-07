@@ -1,3 +1,10 @@
 to design a vertical tack off and landing aircraft with less moving parts as possible I choose to go with delta wing design because it eliminated the drag from the tail, and gave me the possibility to land on the rear by the support of the wing fins.
+
 another design factor that has been implemented is the use of tow counter-rotating propellers on eatch wing to sustain air over the wing area thus slowing the stall speed, and giving yaw authority by the differential-thrust.
+
+the aircraft main wing had a symmetrical airfoil to maintain similar handling and characteristics during hovering and cruising,
+(picture of the wing airfoil)
+the wing had a smooth ending that is angled upwards to give some of the downforces like the horizontal stabilizer that help to reduce the angle that the ailevon need to be trimmed at to gave it more traveling distant.
+(picture of the wing center ending)
+
 
