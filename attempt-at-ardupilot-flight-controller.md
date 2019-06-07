@@ -1,7 +1,7 @@
 
-since i'm not using a [Closed hardware](http://ardupilot.org/plane/docs/common-autopilots.html#closed-hardware) for autopilot a have to install the [autopilot firmware](http://firmware.ardupilot.org/) on the bored and i used [clean-flight](https://chrome.google.com/webstore/detail/cleanflight-configurator/enacoimjcgeinfnnnpajinjgmkahmfgb?hl=en) configuration to do it since its can communicate with the FC by default and capable of flashing firmware on it.
+since I'm not using a [Closed hardware](http://ardupilot.org/plane/docs/common-autopilots.html#closed-hardware) for autopilot a have to install the [autopilot firmware](http://firmware.ardupilot.org/) on the board and I used [clean-flight](https://chrome.google.com/webstore/detail/cleanflight-configurator/enacoimjcgeinfnnnpajinjgmkahmfgb?hl=en) configuration to do it since it can communicate with the FC by default and capable of flashing the firmware on it.
 
-after i have ardupilot installed i configure the VTOL tail-sitter 
+after I have ardupilot installed I configure the VTOL tail-sitter 
 >
 flashed Mission planer successfully
 >
@@ -9,4 +9,4 @@ flashed Mission planer successfully
 
 
 
-work currently stopped because I can not configure the ardupilot properly if you know how please let me know 
+work currently stopped working at ardopilot because I can not configure the plane settings to a VTOL tailsitter properly and there is not enough support online -please let me know if you know anything about configuring a VTOL tailsitter in ardopiolt-
