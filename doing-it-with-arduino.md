@@ -1,7 +1,7 @@
 ### why am I doing this?
 I want to create my own custom flight controller/ configurator
 ### what am I using to do this?
-arduino nano, 
+Arduino nano, 
 MPU 6050,
 2.4GH DSMX receiver
 ### how did I do it?
@@ -12,3 +12,5 @@ and the code is [processingFC_v1](https://github.com/YihiaShakly/VTOL/tree/maste
 >
 ![](https://github.com/YihiaShakly/VTOL/blob/master/WhatsApp%20Image%202019-01-16%20at%2010.57.30%20AM.jpeg?raw=true)
 ![](https://github.com/YihiaShakly/VTOL/blob/master/WhatsApp%20Video%202019-01-16%20at%205.54.57%20PM.gif?raw=true)
+
+then read the PWM signal from the receiver because I need it to set my desired angle of the craft, having a desired angle and an error value from the IMU will able me to implement a PID loop that will try to hold the plane angle in a hover or cruise.  
