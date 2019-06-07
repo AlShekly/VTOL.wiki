@@ -1,6 +1,6 @@
 ### why am I doing this?
 I want to create my own custom flight controller/ configurator
-### what am using to do this?
+### what am I using to do this?
 arduino nano, 
 MPU 6050,
 2.4GH DSMX receiver
