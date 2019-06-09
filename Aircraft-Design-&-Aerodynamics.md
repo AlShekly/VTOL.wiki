@@ -7,11 +7,11 @@ to design a vertical tack off and landing aircraft with less moving parts as pos
 
 (a 3d cad model of the first design)
 
-another design factor that has been implemented is the use of tow counter-rotating propellers on eatch wing to sustain air over the wing area thus slowing the stall speed, and giving yaw authority by the differential-thrust.
+another design factor that has been implemented is the use of tow counter-rotating propellers on each wing to sustain air over the wing area thus slowing the stall speed, giving yaw authority by the differential-thrust and cancel the rolling inertia for each prop since they are spinning opposite to each other.
 
 the aircraft main wing had a symmetrical airfoil to maintain similar handling and characteristics during hovering and cruising,
 (picture of the wing airfoil)
-the wing had a smooth ending that is angled upwards to give some of the downforces like the horizontal stabilizer that help to reduce the angle that the ailevon need to be trimmed at to gave it more traveling distant.
+the wing had a smooth ending that is angled upwards to give some of the downforces like the horizontal stabilizer that help to reduce the angle that the elevon need to be trimmed at to gave it more traveling distant.
 (picture of the wing center ending)
 
 
