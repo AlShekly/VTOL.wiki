@@ -1,7 +1,7 @@
 to design a vertical tack off and landing aircraft with less moving parts as possible I choose to go with delta wing design because it eliminated the drag from the tail, and gave me the possibility to land on the rear by the support of the wing fins.
 ![](https://github.com/YihiaShakly/VTOL/blob/master/Screenshot%20(232).png)
 
-(the first sketch of that demonstrate the overall India of the sing)
+(the first sketch of that demonstrate the overall India of the aircraft)
 
 ![](https://github.com/YihiaShakly/VTOL/blob/master/ezgif.com-crop.gif)
 
