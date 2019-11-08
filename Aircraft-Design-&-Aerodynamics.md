@@ -9,6 +9,8 @@ to design a vertical tack off and landing aircraft with less moving parts as pos
 
 another design factor that has been implemented is the use of tow counter-rotating propellers on each wing to sustain air over the wing area thus slowing the stall speed, giving yaw authority by the differential-thrust and cancel the rolling inertia for each prop since they are spinning opposite to each other.
 
+![](https://en.wikipedia.org/wiki/Counter-rotating_propellers#/media/File:Counter-rotating_propellers.gif)
+
 the aircraft main wing had a symmetrical airfoil to maintain similar handling and characteristics during hovering and cruising,
 
 (picture of the wing airfoil)
