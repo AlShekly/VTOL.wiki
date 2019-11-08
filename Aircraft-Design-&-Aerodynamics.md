@@ -12,7 +12,9 @@ another design factor that has been implemented is the use of tow counter-rotati
 ![](https://github.com/YihiaShakly/VTOL/blob/master/Counter-rotating_propellers.gif)
 
 the aircraft main wing had a symmetrical airfoil to maintain similar handling and characteristics during hovering and cruising,
+
 ![](https://github.com/YihiaShakly/VTOL/blob/master/Screenshot%20(263).png)
+
 (picture of the wing airfoil)
 the wing had a smooth ending that is angled upwards to give some of the downforces like the horizontal stabilizer that help to reduce the angle that the elevon needs to be trimmed at to gave it more traveling distant.
 (picture of the wing center ending)
