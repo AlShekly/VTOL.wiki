@@ -16,6 +16,7 @@ the aircraft main wing had a symmetrical airfoil to maintain similar handling an
 ![](https://github.com/YihiaShakly/VTOL/blob/master/Screenshot%20(263).png)
 
 (picture of the wing airfoil)
+
 the wing had a smooth ending that is angled upwards to give some of the downforces like the horizontal stabilizer that help to reduce the angle that the elevon needs to be trimmed at to gave it more traveling distant.
 (picture of the wing center ending)
 
