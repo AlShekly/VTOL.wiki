@@ -7,7 +7,7 @@ to design a vertical tack off and landing aircraft with less moving parts as pos
 
 (a 3d cad model of the first design)
 
-another design factor that has been implemented is the use of tow counter-rotating propellers on each wing to sustain air over the wing area thus slowing the stall speed, giving yaw authority by the differential-thrust and cancel the rolling inertia for each prop since they are spinning opposite to each other.
+another design factor that has been implemented is the use of tow counter-rotating propellers on each wing to sustain linear airflow over the wing even with high angles of attack which will happen during the tack off and landing, and that mean that the control surfaces will remain functional as long you have thrust on, in addition, counter-rotating propellers cancel each other truck so this design characteristic does not change with rapid change in thrust and angle of attack. also, give the advantage of using "differential trust" to control the aircraft yaw by increasing the thrust on one side more then the other the aircraft will yaw toward the direction with the motor with the least amount of thrust.
 
 ![](https://github.com/YihiaShakly/VTOL/blob/master/Counter-rotating_propellers.gif)
 
@@ -17,7 +17,7 @@ the aircraft main wing had a symmetrical airfoil to maintain similar handling an
 
 (picture of the wing airfoil)
 
-the wing had a smooth ending that is angled upwards to give some of the downforces like the horizontal stabilizer that help to reduce the angle that the elevon needs to be trimmed at to gave it more traveling distant.
+the wing had a smooth ending that is angled upwards to give some of the downforces like the horizontal stabilizer that help to reduce the angle that the elevon needs to be trimmed at to give it more traveling distant.
 (picture of the wing center ending)
 
 for the tack-off and landing the aircraft supposed to land on its wing fins which make it a tail-setter plane and that require the aircraft to hover vertically.
