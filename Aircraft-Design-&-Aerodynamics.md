@@ -9,15 +9,15 @@ to design a vertical tack off and landing aircraft with less moving parts as pos
 
 another design factor that has been implemented is the use of tow counter-rotating propellers on each wing to sustain air over the wing area thus slowing the stall speed, giving yaw authority by the differential-thrust and cancel the rolling inertia for each prop since they are spinning opposite to each other.
 
-![](https://en.wikipedia.org/wiki/Counter-rotating_propellers#/media/File:Counter-rotating_propellers.gif)
+![](https://github.com/YihiaShakly/VTOL/blob/master/Counter-rotating_propellers.gif)
 
 the aircraft main wing had a symmetrical airfoil to maintain similar handling and characteristics during hovering and cruising,
-
+![](https://github.com/YihiaShakly/VTOL/blob/master/Screenshot%20(263).png)
 (picture of the wing airfoil)
-the wing had a smooth ending that is angled upwards to give some of the downforces like the horizontal stabilizer that help to reduce the angle that the elevon need to be trimmed at to gave it more traveling distant.
+the wing had a smooth ending that is angled upwards to give some of the downforces like the horizontal stabilizer that help to reduce the angle that the elevon needs to be trimmed at to gave it more traveling distant.
 (picture of the wing center ending)
 
-for the tack od and landing the aircraft supposed to land on its wing fins which make it a tail-setter plane and that require the aircraft to hover vertically.
+for the tack-off and landing the aircraft supposed to land on its wing fins which make it a tail-setter plane and that require the aircraft to hover vertically.
 
 the earlier test flights were essentially horizontal conventional cruise flight that did not include a lot of hover testing bout forecasted on the neutral and overall stability and how to enhance it so that the hover feature could be implemented on a stable platform.
 
