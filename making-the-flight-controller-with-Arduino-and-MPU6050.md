@@ -1,7 +1,7 @@
 ### The Goal 
 I want to create my own custom flight controller/ configurator for the aircraft so I can develop a better knowledge of the software and writing my own code gave me more capabilities and customization potion.
 
-### process
+### Process
 firstly I read and calculate the pitch roll and yaw axes on the Arduino and then just send it through the serial port so I can display it on the computer
 the code for Arduino is [ArduinoFC_v1](https://github.com/YihiaShakly/VTOL/tree/master/ArduinoFC_v1)
 and then for the processing program, I read the serial port and ignore all “null”s with "try and catch" and then display the values on an aircraft 3d model 
