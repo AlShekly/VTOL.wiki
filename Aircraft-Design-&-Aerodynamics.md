@@ -1,3 +1,10 @@
+inspired by the simplicity of "3d" hovering acrobat RC plans (ex: extra 300, S-batch, edge 540....)
+{picture of these aircraft}
+and the state of the art engineering and flight controls of complicated aircraft that aim to achieve the same objective of vertical hover (like the harrier, F35B)
+{picture of these aircraft}
+I wanted to design something in between, where the aircraft is aerodynamically compatible with both phases of the flight.
+
+
 to design a vertical tack off and landing aircraft with less moving parts as possible I choose to go with delta wing design because it eliminated the drag from the tail, and gave me the possibility to land on the rear by the support of the wing fins.
 ![](https://github.com/YihiaShakly/VTOL/blob/master/Screenshot%20(232).png)
 
