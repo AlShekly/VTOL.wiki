@@ -2,9 +2,11 @@ inspired by the simplicity of "3d" hovering acrobat RC plans (ex: extra 300, S-b
 
 {picture of these aircraft}
 
+
 and the state of the art engineering and flight controls of complicated aircraft that aim to achieve the same objective of vertical hover (like the harrier, F35B)
 
 {picture of these aircraft}
+
 
 I wanted to design something in between, where the aircraft is aerodynamically compatible with both phases of the flight.
 
